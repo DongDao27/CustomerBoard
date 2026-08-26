@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Product Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="board">
+        <section class="form-panel" aria-label="Product entry form">
+            <label for="customerName">Fullname_Customer</label>
+            <input type="text" id="customerName">
+
+            <label for="productId">Id_Pro</label>
+            <input type="text" id="productId">
+
+            <label for="productName">Name_Pro</label>
+            <input type="text" id="productName">
+
+            <label for="quantity">Quantity_Pro</label>
+            <input type="number" id="quantity" min="0" step="1">
+
+            <label for="price">Price_Pro</label>
+            <input type="number" id="price" min="0" step="0.01">
+
+            <div class="actions">
+                <button type="button" id="saveBtn">Save</button>
+                <button type="button" id="showBtn">Show</button>
+                <button type="button" id="resetBtn">Reset</button>
+            </div>
+        </section>
+
+        <section class="table-panel" aria-label="Saved products">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Auto_Increment</th>
+                        <th>Fullname_Customer</th>
+                        <th>Id_Pro</th>
+                        <th>Name_Pro</th>
+                        <th>Quantity_Pro</th>
+                        <th>Price_Pro</th>
+                        <th>Discount</th>
+                        <th>Amount</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="productRows"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
